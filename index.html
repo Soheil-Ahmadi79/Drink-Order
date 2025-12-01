@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>order</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+
+<body>
+    <div class="title">
+        <h1>سفارش ساز نوشیدنی🍹</h1>
+    </div>
+
+    <!-- box -->
+    <div class="orderBox">
+        <label class="type-drink ">نوع نوشیدنی را انتخاب کن</label><br>
+        <input type="text" placeholder="نام شما" id="nameInput" class="margin_1rem"><br>
+
+        <select id="drinkSelect" class="margin_1rem">
+            <option value="" disabled selected>--انتخاب نوشیدنی--</option>
+            <option value="قهوه">قهوه ☕</option>
+            <option value="چای">چای 🍵</option>
+            <option value="آب پرتغال">آب پرتغال 🍊</option>
+            <option value="شیرموز">شیرموز 🍌</option>
+        </select>
+        <br>
+        <input type="text" placeholder="افزودنی ها (مثل : شیر,شکر,دارچین)" id="extraInput" class="margin_1rem">
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button class="btn" onclick="submitOrder()">ثبت سفارش</button>
+            <button class="btn" onclick="changeTheme()">تغییر تم</button>
+            <button class="btn" onclick="emptyBox()">خالی کردن لیست</button>
+        </div>
+        <div class="errormsg margin_1rem" id="error"></div>
+
+    </div>
+
+    <!-- Order List -->
+    <div class="orderList" id="orderList1">
+        <strong>سفارش های ثبت شده :</strong>
+        <ul id="ordersUl"></ul>
+    </div>
+
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

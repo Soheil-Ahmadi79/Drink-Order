@@ -1,0 +1,70 @@
+body{
+    text-align: center;
+    background-color: azure;
+    direction: rtl;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2rem;
+}
+.orderBox{
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.371);
+    padding: 2rem;
+    width:25rem;
+    border-radius: 1rem;
+}
+.margin_1rem{
+    margin-top: 1rem;
+}
+.type-drink{
+    font-size: 2rem;
+    font-weight: 700;
+}
+#nameInput , #extraInput{
+    width: 93%;
+    padding: 0.7rem 12px;
+}
+#nameInput::placeholder{
+    padding-right: 10px;
+    font-size: 1rem;
+    color: rgba(0, 0, 0, 0.485);
+}
+#drinkSelect{
+    width: 100%;
+    padding: 0.7rem 10px;
+    color: rgba(0, 0, 0, 0.485);
+    font-size: 1rem;
+    padding-right: 10px;
+}
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+.btn{
+    background-color: rgb(0, 89, 255);
+    border: none;
+    padding:1rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #ffffff;
+}
+.orderList{
+    background-color: antiquewhite;
+    text-align: justify;
+    padding: 1rem 2rem 3rem 2rem;
+    margin-top: 2rem;
+    border-radius:10px ;
+    font-weight: 700;
+    width: 25rem;
+    font-size: 1.2rem;
+}
+#error{
+    color: red;
+}
+.bgc_dark{
+   background: linear-gradient(to right , red , black);
+   color: white;
+}
